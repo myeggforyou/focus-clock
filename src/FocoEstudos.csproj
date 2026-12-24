@@ -1,0 +1,21 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net9.0-windows</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <AssemblyName>FocoEstudos</AssemblyName>
+    <RootNamespace>FocoEstudos</RootNamespace>
+    <ApplicationIcon>icone.ico</ApplicationIcon>
+    <SatelliteResourceLanguages>pt-BR</SatelliteResourceLanguages>
+    <InvariantGlobalization>true</InvariantGlobalization>
+    <!-- Não grava o caminho da pasta do usuário no programa compilado -->
+    <PathMap>$(MSBuildProjectDirectory)=src</PathMap>
+    <DebugType>none</DebugType>
+  </PropertyGroup>
+  <ItemGroup>
+    <Content Include="web\**" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="icone.ico" CopyToOutputDirectory="PreserveNewest" />
+  </ItemGroup>
+</Project>

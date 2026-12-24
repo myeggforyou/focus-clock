@@ -1,0 +1,13 @@
+# Dados pessoais: tarefas, registros de foco, cópias e perfil do navegador
+dados/
+
+# Programa compilado e arquivos do compilador
+app/
+bin/
+obj/
+*.pdb
+*.user
+.vs/
+
+# Atalhos guardam o caminho da pasta do usuário
+*.lnk
